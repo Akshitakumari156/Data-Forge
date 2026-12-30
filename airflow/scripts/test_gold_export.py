@@ -4,7 +4,7 @@ from databricks import sql
 
 connection = sql.connect(
     server_hostname=os.environ["DATABRICKS_HOST"].replace("https://", ""),
-    http_path="/sql/1.0/warehouses/d95379181ea69136",
+    http_path="/sql/1.0/warehouses/f376f358eaff110f",
     access_token=os.environ["DATABRICKS_TOKEN"]
 )
 

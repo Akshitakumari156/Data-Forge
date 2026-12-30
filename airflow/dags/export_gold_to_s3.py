@@ -10,8 +10,8 @@ from databricks import sql
 
 # ---------------- CONFIGURATION ----------------
 
-BUCKET_NAME = "walmartatharva"
-S3_REGION = "ap-southeast-2"
+BUCKET_NAME = "akshita456"
+S3_REGION = "ap-south-1"
 BATCH_SIZE = 10000
 
 GOLD_TABLES = [
@@ -135,7 +135,7 @@ def main():
         server_hostname=os.environ[
             "DATABRICKS_HOST"
         ].replace("https://", ""),
-        http_path="/sql/1.0/warehouses/d95379181ea69136",
+        http_path="/sql/1.0/warehouses/f376f358eaff110f",
         access_token=os.environ["DATABRICKS_TOKEN"]
     )
 

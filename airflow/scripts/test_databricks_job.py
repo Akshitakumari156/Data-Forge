@@ -18,7 +18,7 @@ print("Connected to Databricks!")
 
 # 2. Trigger the existing Databricks Job
 job_trigger = ws.jobs.run_now(
-    job_id=559950114571209
+    job_id=278268184478661
 )
 
 run_id = job_trigger.run_id

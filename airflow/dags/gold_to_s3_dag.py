@@ -16,7 +16,7 @@ GOLD_TABLES = [
     "fact_orders",
 ]
 
-S3_REGION = "ap-southeast-2"
+S3_REGION = "ap-south-1"
 
 
 @dag(
@@ -41,7 +41,7 @@ def gold_to_s3_pipeline():
             server_hostname=os.environ[
                 "DATABRICKS_HOST"
             ].replace("https://", ""),
-            http_path="/sql/1.0/warehouses/d95379181ea69136",
+            http_path="/sql/1.0/warehouses/f376f358eaff110f",
             access_token=os.environ["DATABRICKS_TOKEN"]
         )
 

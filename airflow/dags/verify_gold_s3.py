@@ -7,9 +7,9 @@ import pyarrow.parquet as pq
 from databricks import sql
 
 
-BUCKET_NAME = "walmartatharva"
-S3_REGION = "ap-southeast-2"
-WAREHOUSE_ID = "d95379181ea69136"
+BUCKET_NAME = "akshita456"
+S3_REGION = "ap-south-1"
+WAREHOUSE_ID = "f376f358eaff110f"
 
 GOLD_TABLES = [
     "dim_customers",

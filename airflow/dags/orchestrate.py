@@ -27,7 +27,7 @@ def orchestrate():
 
         # 2. Trigger the existing Databricks Job
         job_trigger = ws.jobs.run_now(
-            job_id=559950114571209
+            job_id=278268184478661
         )
 
         run_id = job_trigger.run_id
@@ -107,7 +107,7 @@ def orchestrate():
 
     gold_facts = BashOperator(
         task_id='gold_facts',
-        bash_command="cd /opt/airflow/walmart_project && dbt run --select gold/facts"
+        bash_command="cd /opt/airflow/walmart_project && dbt run --select models/gold/fact"
     )
 
     trigger_s3_export = TriggerDagRunOperator(
